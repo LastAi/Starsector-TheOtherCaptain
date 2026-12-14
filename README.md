@@ -15,7 +15,7 @@ the Wheel and the gala decides how it ends.
 
 ## Needs
 
-- **[SagaLib](https://github.com/LastAi/Starsector-SagaLib/releases) 1.4** or newer
+- **[SagaLib](https://github.com/LastAi/Starsector-SagaLib/releases) 1.5** or newer
 - **[Generic Image Mod](https://github.com/LastAi/Starsector-GenericImageMod)** (two of the gala's pictures)
 
 ## Open it in Saga Forge
