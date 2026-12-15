@@ -2,21 +2,31 @@
 
 ![John Starsector and Jane Starsector, Revenue Officer Anselm Varro and Phan from the Foundling Wheel](preview.png)
 
-A comedy questline for **Starsector 0.98a**: someone has been evading taxes under your name.
+A comedy questline for **Starsector 0.98a and 0.98.5a**: someone has been evading taxes under your name.
 
 Follow the paper trail of John Starsector (or Jane, if you play a woman), a walking disaster with
 good papers, from a Hegemony customs stop through the Foundling Wheel orphanage and its charity gala
 to a reckoning, while a Hegemony warrant keeps growing. How you handle the tax collector, the kids at
 the Wheel and the gala decides how it ends.
 
-> **Work in progress, being playtested.** The story is complete and exported, so this folder is a
-> mod you can try: copy it into `Starsector/mods/` (it needs the two mods below). It hasn't been
-> played through in game yet, so expect rough edges. A release zip comes once it has.
+> **Alpha.** The story is complete and loads cleanly in both games (a new game, a market, a dialog,
+> save and load), but it hasn't been played through to an ending in game yet, so expect rough edges.
 
 ## Needs
 
 - **[SagaLib](https://github.com/LastAi/Starsector-SagaLib/releases) 1.5** or newer
-- **[Generic Image Mod](https://github.com/LastAi/Starsector-GenericImageMod)** (two of the gala's pictures)
+- **[Generic Image Mod](https://github.com/LastAi/Starsector-GenericImageMod/releases)** (two of the gala's pictures)
+
+## Install
+
+1. Download the zip for your game from [Releases](https://github.com/LastAi/Starsector-TheOtherCaptain/releases):
+   `TheOtherCaptain-<version>-0.98a.zip` or `TheOtherCaptain-<version>-0.98.5a.zip` (identical except
+   for the game version in `mod_info.json`).
+2. Unzip it into `Starsector/mods/`, next to SagaLib and Generic Image Mod, and enable all three in the launcher.
+3. The quest starts at Hegemony markets: a customs officer stops you over taxes you never owed.
+
+Problems? Attach `Starsector/starsector.log` (lines with `[SagaLib]` help most) to an
+[issue](https://github.com/LastAi/Starsector-TheOtherCaptain/issues).
 
 ## Open it in Saga Forge
 
